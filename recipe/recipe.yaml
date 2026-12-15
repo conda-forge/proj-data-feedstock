@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.25"
+  version: "1.26"
 
 package:
   name: proj-data
@@ -9,11 +9,11 @@ package:
 
 source:
   url: http://download.osgeo.org/proj/proj-data-${{ version }}.tar.gz
-  sha256: 16d65cb5d25b7d8492dbde4d39cafcc8c42f3e55e6715bac4d87519d6d08f4c8
+  sha256: 8460eb2e74297ce0ea48653d7dbe0d6a3649f589b5fa6271ae53a95f1bae9918
   target_directory: data
 
 build:
-  number: 1
+  number: 0
   noarch: generic
 
 requirements:
